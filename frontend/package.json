@@ -15,14 +15,14 @@
   },
   "license": "AGPL-3.0-or-later",
   "dependencies": {
-    "@aparajita/capacitor-secure-storage": "^8.0.1",
-    "@capacitor-mlkit/barcode-scanning": "^8.2.1",
-    "@capacitor/app": "^8.0.0",
-    "@capacitor/core": "^8.5.3",
-    "@capacitor/filesystem": "^8.1.5",
-    "@capacitor/local-notifications": "^8.0.0",
-    "@capacitor/share": "^8.0.0",
-    "@capacitor/splash-screen": "^8.0.2",
+    "@aparajita/capacitor-secure-storage": "^9.0.0",
+    "@capacitor-mlkit/barcode-scanning": "^9.0.0",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/local-notifications": "^9.0.1",
+    "@capacitor/share": "^9.0.3",
+    "@capacitor/splash-screen": "^9.0.3",
     "jsqr": "^1.4.0",
     "leaflet": "^1.9.4",
     "lean-qr": "^2.7.4",
@@ -32,15 +32,15 @@
     "zustand": "^5.0.15"
   },
   "devDependencies": {
-    "@capacitor/android": "^8.5.3",
-    "@capacitor/cli": "^8.5.3",
-    "@capacitor/ios": "^8.5.3",
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/cli": "^9.2.1",
+    "@capacitor/ios": "^9.2.1",
     "@vitejs/plugin-react": "^6.1.2",
-    "@vitest/coverage-v8": "^4.1.12",
-    "fast-check": "^4.10.2",
-    "happy-dom": "^20.14.6",
+    "@vitest/coverage-v8": "^5.1.2",
+    "fast-check": "^5.0.1",
+    "happy-dom": "^21.0.4",
     "linkedom": "^0.18.13",
     "vite": "^8.3.4",
-    "vitest": "^4.1.12"
+    "vitest": "^5.1.2"
   }
 }
